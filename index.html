@@ -201,7 +201,6 @@ function addRange(start,end,ev,skip){
 }
 
 // --- Multi-day series ---
-addRange('2026-12-31','2026-12-31',{t:'1:30pm & 8pm',lbl:'PDC World Darts Championship',sport:'Darts',plat:['vtm']},[]);
 
 // --- Hockey World Cup — Belgium group matches (Wavre) ---
 
@@ -218,20 +217,22 @@ addRange('2026-12-31','2026-12-31',{t:'1:30pm & 8pm',lbl:'PDC World Darts Champi
 // --- AUTO-DETECTED (daily bot — do not hand-edit below this line) ---
 add('2027-01-01',{t:'13:35 - 14:40',lbl:'GP Sven Nys',sport:'Cyclocross',plat:['vrt']});
 add('2027-01-01',{t:'14:40 - 16:25',lbl:'GP Sven Nys',sport:'Cyclocross',plat:['vrt']});
+add('2027-01-01',{t:'Live now',lbl:'GP Sven Nys',sport:'Cyclocross',plat:['vrt']});
 add('2027-01-02',{t:'13:35 - 15:40',lbl:'Kortrijk - Oostende',sport:'Basketball',plat:['vrt']});
 add('2027-01-03',{t:'13:35 - 14:40',lbl:'Zonhoven',sport:'Cyclocross',plat:['vrt']});
 add('2027-01-03',{t:'14:40 - 16:25',lbl:'Zonhoven',sport:'Cyclocross',plat:['vrt']});
 add('2027-01-06',{t:'20:20 - 22:30',lbl:'Maaseik - Civitanova',sport:'Volleyball',plat:['vrt']});
 add('2027-01-09',{t:'13:30 - 14:30',lbl:'BK junioren jongens',sport:'Cyclocross',plat:['vrt']});
+add('2027-01-10',{t:'13:30 - 14:40',lbl:'BK mannen U23',sport:'Cyclocross',plat:['vrt']});
 // --- end auto-detected ---
 
 // ---- Render ----
 const MONTHS=[
-  {name:'December 2026',y:2026,m:11},
   {name:'January 2027',y:2027,m:0},
   {name:'February 2027',y:2027,m:1},
   {name:'March 2027',y:2027,m:2},
   {name:'April 2027',y:2027,m:3},
+  {name:'May 2027',y:2027,m:4},
 ];
 const DOW=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
 const root=document.getElementById('cal');
